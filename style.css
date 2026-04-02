@@ -1,0 +1,59 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f2f5;
+    font-family: 'Arial', sans-serif;
+}
+
+.game-container {
+    text-align: center;
+}
+
+.info-bar {
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+#game-board {
+    width: 500px;
+    height: 400px;
+    background-color: #ffffff;
+    border: 3px solid #333;
+    position: relative; /* 공의 위치 기준점이 됨 */
+    overflow: hidden;
+    margin: 0 auto;
+    cursor: crosshair;
+}
+
+.target {
+    width: 40px;
+    height: 40px;
+    background-color: #ff4757;
+    border-radius: 50%;
+    position: absolute;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.target:active {
+    transform: scale(0.8);
+}
+
+#start-btn {
+    margin-top: 20px;
+    padding: 10px 30px;
+    font-size: 1rem;
+    background-color: #2ed573;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#start-btn:hover {
+    background-color: #26af61;
+}
